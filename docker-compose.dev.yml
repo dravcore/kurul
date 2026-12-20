@@ -125,7 +125,7 @@ services:
   # verification links and invitation mail from the web UI instead of a real inbox — see
   # docs/development.md#smtp-and-mailpit.
   mailpit:
-    image: axllent/mailpit:v1.31.1@sha256:98b916bd3c8d61f7633a52d3ea2f58d00620cb01ca57ab59edde68c347a95365
+    image: axllent/mailpit:v1.35.0@sha256:e8e223dffcee725fc0e54371980e4c640a8994bcc38426a381f71988ef0749ec
     restart: unless-stopped
     logging: *logging
     <<: *hardened
